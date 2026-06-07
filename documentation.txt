@@ -1,0 +1,93 @@
+===============================================
+   BANKING SYSTEM CONSOLE - DOCUMENTATION
+===============================================
+Intern ID  : CITS3437
+Name       : Aditya Singla
+Weeks      : 4 Weeks (3rd June - 1st July)
+Company    : CodTech IT Solutions
+===============================================
+
+1. PROJECT OVERVIEW
+-------------------
+The Banking System Console is a C-based application
+that simulates basic banking operations through a
+menu-driven console interface. It uses file handling
+to permanently store account data.
+
+2. MODULES / FUNCTIONS
+-----------------------
+a) create_account()
+   - Creates a new bank account
+   - Assigns unique account number starting from 1001
+   - Requires minimum Rs. 500 opening balance
+
+b) deposit_money()
+   - Deposits money into existing account
+   - Searches account by account number
+   - Updates and saves balance
+
+c) withdraw_money()
+   - Withdraws money from account
+   - Checks minimum balance of Rs. 500
+   - Prevents overdraft
+
+d) check_balance()
+   - Displays current balance of account
+   - Shows account holder name and type
+
+e) view_account()
+   - Shows complete account details
+   - Displays account number, name, type, balance
+
+f) view_all_accounts()
+   - Displays all accounts in table format
+   - Shows total number of accounts
+
+g) delete_account()
+   - Deletes an account permanently
+   - Asks for confirmation before deleting
+
+h) save_data()
+   - Saves all account data to accounts.dat file
+   - Uses binary file writing
+
+i) load_data()
+   - Loads account data from file on startup
+   - Restores previous session data
+
+3. DATA STRUCTURES USED
+------------------------
+- struct Account: Stores account details
+  * account_number (int)
+  * name (char array)
+  * balance (float)
+  * account_type (char array)
+
+- Array of structs: accounts[MAX_ACCOUNTS]
+- File handling: Binary read/write
+
+4. CONCEPTS COVERED
+--------------------
+- Structures (struct)
+- Arrays
+- File Handling (fread, fwrite)
+- Functions
+- Switch-Case
+- Loops (while, for)
+- Pointers (FILE*)
+
+5. HOW TO COMPILE AND RUN
+--------------------------
+Compile:  gcc banking_system.c -o banking_system
+Run:      ./banking_system (Linux/Mac)
+          banking_system.exe (Windows)
+
+6. LIMITATIONS
+---------------
+- Maximum 100 accounts supported
+- Console-based only (no GUI)
+- Single user system
+
+===============================================
+         END OF DOCUMENTATION
+===============================================
